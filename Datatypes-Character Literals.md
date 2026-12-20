@@ -19,3 +19,4 @@ print(y)
 <img width="93" height="147" alt="image" src="https://github.com/user-attachments/assets/6e6edbd2-4f6e-4995-b409-085b6c15d759" />
 
 ## Result
+Successfully wrote a Python program to check whether the given number is even or odd using if...else statements.
